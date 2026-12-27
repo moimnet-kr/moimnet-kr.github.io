@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>[모임넷] 가람대학교 전산실 15회 송년회</title>
+<meta name="description" content="2027년 12월 18일(토) 오후 6시 30분 · 가람대 정문 앞 호프 둥지 2층">
+<meta property="og:title" content="[모임넷] 가람대학교 전산실 15회 송년회">
+<meta property="og:description" content="2027년 12월 18일(토) 오후 6시 30분 · 호프 둥지 2층">
+<meta property="og:image" content="https://moimnet-kr.github.io/garam15/og.png">
+<meta property="og:url" content="https://moimnet-kr.github.io/garam15/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%230000a8%22/%3E%3Ctext x=%228%22 y=%2212.5%22 font-size=%2211%22 text-anchor=%22middle%22 fill=%22%2355ffff%22%3EM%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0000a8">
+<style>
+@font-face{font-family:'NeoDGM';src:url(../assets/neodgm.woff2) format('woff2');font-display:block}
+:root{--b:#0000a8;--g:#c0c0c0;--w:#fff;--y:#ffff55;--c:#55ffff;--n:#55ff55;--r:#ff5555;--d:#9a9aff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000}
+body{font:16px/1.65 'NeoDGM',ui-monospace,monospace;color:var(--w);-webkit-font-smoothing:none;-webkit-text-size-adjust:100%;display:flex;justify-content:center}
+#t{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;background:var(--b);position:relative;overflow:hidden}
+#t:after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px)}
+.bar{background:var(--g);color:#000;display:flex;justify-content:space-between;align-items:center;padding:5px 10px;font-size:14px;flex:none;border-bottom:2px solid #808080}
+.bar.bot{border-bottom:0;border-top:2px solid #fff}
+#snd{background:none;border:0;font:inherit;color:#000;cursor:pointer;padding:0}
+#m{flex:1;overflow-y:auto;padding:14px 16px 28px;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+.y{color:var(--y)}.c{color:var(--c)}.n{color:var(--n)}.r{color:var(--r)}.d{color:var(--d)}
+.hr{border-top:1px dashed var(--d);margin:12px 0}
+pre{font:inherit;white-space:pre;line-height:1.15}
+.logo{color:var(--c);font-size:13px;margin:4px 0 2px}
+#letter{white-space:pre-wrap;word-break:keep-all;min-height:1em}
+.cur:after{content:'_';animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.box{border:2px solid var(--w);padding:10px 12px;margin:14px 0 4px;position:relative}
+.box .tt{position:absolute;top:-12px;left:12px;background:var(--b);padding:0 6px;color:var(--y)}
+.row{display:flex;gap:10px}
+.row span{word-break:keep-all}.row span:first-child{flex:none;width:4.2em;color:var(--c)}
+.menu{margin-top:16px;display:grid;gap:8px}
+.menu a{display:block;color:var(--w);text-decoration:none;border:2px solid var(--g);padding:9px 12px;background:#00007a}
+.menu a:active{background:var(--g);color:#000}
+.menu a b{font-weight:normal;color:var(--y);margin-right:6px}
+#cover.hid{display:none}
+#cover{position:absolute;inset:0;background:var(--b);z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer}
+#cover .lg{color:var(--c);font-size:44px;line-height:1.1;letter-spacing:4px}#cover .en{color:var(--w);font-size:13px;letter-spacing:9px;margin:6px 0 30px 9px}
+.lg2{color:var(--c);font-size:30px;line-height:1.1;letter-spacing:3px;margin-top:6px}.en2{font-size:12px;letter-spacing:7px;color:var(--d);margin-bottom:6px}
+#cover .k{color:var(--y);animation:bl 1.2s steps(1) infinite;margin-top:26px}
+.foot{text-align:center;color:var(--d);font-size:13px;margin-top:22px}
+</style>
+</head>
+<body>
+<div id="t">
+  <div class="bar"><span>MOIMNET 모임넷</span><button id="snd" aria-label="소리 켜고 끄기">[소리 켬]</button></div>
+  <div id="m"></div>
+  <div class="bar bot"><span id="st">대기 중</span><span id="clk"></span></div>
+  <div id="cover">
+<div class="lg">모임넷</div><div class="en">MOIMNET</div>
+    <div class="y">초대장이 도착했습니다</div>
+    <div style="margin-top:10px">가람대학교 전산실 15회 송년회</div>
+    <div class="k">▶ 화면을 누르면 접속합니다</div>
+  </div>
+</div>
+<script>
+/* ===== 주문마다 바꾸는 곳 ===== */
+const CFG={
+  group:'가람대학교 전산실 15회',
+  title:'가람대학교 전산실 15회 송년회',
+  dial:'01410',
+  letter:
+`전산실 15회 동기 여러분, 잘 지내셨습니까.
+
+밤새 전산실 286 앞에 붙어 앉아
+과제 돌려 놓고 라면 끓여 먹던 게
+엊그제 같은데, 벌써 한 해가 또 저뭅니다.
+
+올해 송년회는 우리가 매일 드나들던
+정문 앞 '둥지'에서 엽니다.
+그 시절 전산실 아이디가 기억나시는 분은
+알려 주세요. 명찰에 적어 드리겠습니다.
+
+얼굴 한번 봅시다. 접속 기다리겠습니다.`,
+  sign:'- 총무 김가람 드림 -',
+  when:'2027-12-18T18:30:00+09:00', whenText:'2027년 12월 18일(토) 저녁 6:30',
+  place:'호프 둥지 2층', addr:'가람대학교 정문 앞', map:'https://map.naver.com/p/search/'+encodeURIComponent('가람대학교'),
+  fee:'3만 원 (당일 현장 납부)',
+  bring:'그 시절 사진 한 장',
+  host:'총무 김가람', phone:'010-0000-0000',
+  rsvp:'[전산실 15회 송년회] 참석합니다. 이름: '
+};
+/* ===== 여기까지 ===== */
+
+const $=s=>document.querySelector(s),M=$('#m'),ST=$('#st');
+let SOUND=true,AC=null,KB=null,skip=false;
+$('#snd').onclick=e=>{e.stopPropagation();SOUND=!SOUND;$('#snd').textContent=SOUND?'[소리 켬]':'[소리 끔]'};
+const pad=n=>String(n).padStart(2,'0');
+setInterval(()=>{const d=new Date();$('#clk').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())},500);
+
+/* 소리: 모뎀 다이얼·접속음은 직접 합성, 자판 소리는 kb.wav */
+function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch(e){return null}
+ fetch('../assets/kb.wav').then(r=>r.arrayBuffer()).then(b=>new Promise((o,n)=>AC.decodeAudioData(b,o,n))).then(b=>KB=b).catch(()=>{})}
+ if(AC.state==='suspended')AC.resume();return AC}
+function tone(f,t,d,g=.05,type='sine'){const o=AC.createOscillator(),v=AC.createGain();o.type=type;o.frequency.value=f;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.01);v.gain.setValueAtTime(g,t+Math.max(.02,d-.02));v.gain.linearRampToValueAtTime(0,t+d);o.connect(v).connect(AC.destination);o.start(t);o.stop(t+d+.05)}
+function noise(t,d,f,g=.05){const n=AC.sampleRate*d,b=AC.createBuffer(1,n,AC.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=AC.createBufferSource(),bp=AC.createBiquadFilter(),v=AC.createGain();s.buffer=b;bp.type='bandpass';bp.frequency.setValueAtTime(f,t);bp.frequency.linearRampToValueAtTime(f*1.6,t+d);bp.Q.value=1.2;v.gain.setValueAtTime(g,t);v.gain.linearRampToValueAtTime(0,t+d);s.connect(bp).connect(v).connect(AC.destination);s.start(t)}
+const DT={'0':[941,1336],'1':[697,1209],'2':[697,1336],'3':[697,1477],'4':[770,1209],'5':[770,1336],'6':[770,1477],'7':[852,1209],'8':[852,1336],'9':[852,1477]};
+function dial(num){if(!SOUND||!ac())return 1800;let t=AC.currentTime+.05;const s=t;tone(350,t,.9,.03);tone(440,t,.9,.03);t+=1;for(const d of num){const[l,h]=DT[d];tone(l,t,.12,.04);tone(h,t,.12,.04);t+=.19}t+=.3;return(t-s)*1000}
+function handshake(){if(!SOUND||!ac())return 1400;let t=AC.currentTime+.05;const s=t;tone(2100,t,1,.04);t+=1.1;for(let i=0;i<24;i++)tone(i%2?980:1180,t+i*.035,.035,.04,'square');t+=.9;noise(t,1.4,1400,.07);for(let i=0;i<12;i++)tone(i%3?2400:1200,t+i*.11,.08,.02,'square');t+=1.5;noise(t,.7,2200,.05);t+=.7;return(t-s)*1000}
+function chime(){if(!SOUND||!ac())return;const t=AC.currentTime+.02;tone(880,t,.12,.06,'square');tone(1320,t+.13,.2,.05,'square')}
+let lastP=-1;function key(){if(!SOUND||!AC||!KB)return;const P=[.66,.72,.8,.87,.95,1.04,1.14,1.25];let j;do{j=Math.random()*P.length|0}while(j===lastP);lastP=j;const s=AC.createBufferSource(),v=AC.createGain();s.buffer=KB;s.playbackRate.value=P[j];v.gain.value=.45+Math.random()*.3;s.connect(v).connect(AC.destination);s.start()}
+
+const wait=ms=>new Promise(r=>setTimeout(r,skip?0:ms));
+/* 화면 출력: 14400bps 모뎀처럼 글자가 왼쪽부터 차례로 찍힌다 (페이드 없음) */
+const BPS=260; /* 1초에 찍히는 글자 수 */
+function put(h,c=''){const d=document.createElement('div');d.className=c;d.innerHTML=h;M.appendChild(d);
+ const nodes=[],w=document.createTreeWalker(d,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){nodes.push([n,n.textContent]);n.textContent=''}
+ d.style.visibility='hidden';
+ return new Promise(res=>{let i=0,k=0;const step=()=>{d.style.visibility='';
+  let budget=skip?1e9:Math.max(1,Math.round(BPS*16/1000));
+  while(budget>0&&i<nodes.length){const[nd,t]=nodes[i];const take=Math.min(budget,t.length-k);nd.textContent=t.slice(0,k+take);k+=take;budget-=take;if(k>=t.length){i++;k=0}}
+  M.scrollTop=M.scrollHeight;if(i<nodes.length)setTimeout(step,16);else res(d)};step()})}
+const line=(h,c='')=>{const d=document.createElement('div');d.className=c;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
+async function typeOut(el,text,cps=22){el.classList.add('cur');for(const ch of text){if(skip){el.textContent+=text.slice(el.textContent.length);break}
+ el.textContent+=ch;if(ch!==' '&&ch!=='\n')key();M.scrollTop=M.scrollHeight;await new Promise(r=>setTimeout(r,ch==='\n'?260:1000/cps))}el.classList.remove('cur')}
+
+function dday(){const d=Math.ceil((new Date(CFG.when)-new Date())/864e5);return d>0&&d<=100?` <span class="y">D-${d}</span>`:d===0?' <span class="y">오늘!</span>':''}
+function gcal(){const d=new Date(CFG.when),e=new Date(+d+3*36e5),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+ return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(CFG.title)+'&dates='+f(d)+'/'+f(e)+'&location='+encodeURIComponent(CFG.place+' ('+CFG.addr+')')+'&details='+encodeURIComponent(location.href.split('#')[0])}
+const sep=/iPhone|iPad|Mac/.test(navigator.userAgent)?'&':'?';
+
+async function run(){
+ M.innerHTML='';skip=false;
+ ST.textContent='전화 거는 중';
+ await put(`<span class="d">ATDT ${CFG.dial}</span>`);
+ await wait(dial(CFG.dial));
+ ST.textContent='접속 중';
+ await put(`<span class="d">신호 확인 중...</span>`);
+ await wait(handshake());
+ await put('CONNECT 14400/ARQ/V42BIS','n');ST.textContent='14400 접속';
+ await wait(500);
+ await put('<div class="lg2">모임넷</div><div class="en2">MOIMNET</div>');
+ await put('<span class="d">모임 전용 통신, 모임넷입니다</span>');
+ await wait(700);chime();
+ await put(`<span class="y">★ ${CFG.title}</span>`);
+ const rc=await put(`<span class="d">초대장을 받는 중입니다</span>`);
+ for(let i=0;i<3;i++){await wait(280);rc.firstChild.textContent+='.'}
+ await wait(300);
+ line('','hr');
+ const L=line('','');L.id='letter';
+ await typeOut(L,CFG.letter);
+ await wait(300);
+ await put(`<div style="text-align:right;margin-top:8px" class="c">${CFG.sign}</div>`);
+ await wait(600);
+ await put(`<div class="tt">[ 모임 안내 ]</div>
+<div class="row"><span>일 시</span><span>${CFG.whenText}${dday()}</span></div>
+<div class="row"><span>장 소</span><span>${CFG.place}<br><span class="d">${CFG.addr}</span></span></div>
+<div class="row"><span>회 비</span><span>${CFG.fee}</span></div>
+<div class="row"><span>준비물</span><span>${CFG.bring}</span></div>
+<div class="row"><span>문 의</span><span>${CFG.host}</span></div>`,'box');
+ await wait(500);
+ const tel=CFG.phone.replace(/\D/g,'');
+ await put(`<div class="y" style="margin-top:14px">무엇을 하시겠습니까?</div>
+<div class="menu">
+<a href="sms:${tel}${sep}body=${encodeURIComponent(CFG.rsvp)}"><b>1.</b>참석합니다 (문자 보내기)</a>
+<a href="${CFG.map}" target="_blank" rel="noopener"><b>2.</b>오시는 길 (지도 보기)</a>
+<a href="moim.ics"><b>3.</b>기본 캘린더에 넣기</a>
+<a href="${gcal()}" target="_blank" rel="noopener"><b>4.</b>구글 캘린더에 넣기</a>
+<a href="tel:${tel}"><b>5.</b>총무에게 전화하기</a>
+<a href="#" id="again"><b>6.</b>처음부터 다시 보기</a>
+</div>
+<div class="foot">MOIMNET · 모임 전용 통신</div>`);
+ $('#again').onclick=e=>{e.preventDefault();run()};
+ ST.textContent='수신 완료';
+}
+$('#cover').onclick=()=>{ac();$('#cover').classList.add('hid');run()};
+M.addEventListener('click',e=>{if(!e.target.closest('a'))skip=true});
+</script>
+</body>
+</html>
